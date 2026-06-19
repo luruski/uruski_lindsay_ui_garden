@@ -4,21 +4,32 @@ A component library built with React, TypeScript, and Storybook.
 
 ## How to Run on localhost:8083
 
-### Option 1: Using Docker
+### Using Docker
 
-1. Make sure Docker is running on your machine
+1. Make sure Docker is running
 2. Build the container:
+   docker build -t uruski_lindsay_coding_assignment12 .
 3. Run the container:
-4. Open your browser and go to http://localhost:8083
+   docker run -p 8083:8083 uruski_lindsay_coding_assignment12
+4. Open browser at http://127.0.0.1:8083
 
-### Option 2: Running Locally
+### Running Locally
 
 1. Install dependencies:
+   npm install --legacy-peer-deps
 2. Start the app:
-3. Open your browser and go to http://localhost:3000
+   npm start
+3. Open browser at http://localhost:3000
 
-## How to View Storybook
-Then open http://localhost:6006
+## View Storybook
+
+   npm run storybook
+
+Open http://localhost:6006
+
+## Run Tests
+
+   npm test
 
 ## Components
 
@@ -31,5 +42,3 @@ Then open http://localhost:6006
 - Img
 - Hero Image
 - Card
-
-## Testing
