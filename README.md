@@ -2,41 +2,47 @@
 
 A component library built with React, TypeScript, and Storybook.
 
-## How to Run on localhost:8083
+## Step 1 - Install Dependencies
 
-### Using Docker
+npm install --legacy-peer-deps
 
-1. Make sure Docker is running
-2. Build the container:
-   docker build -t uruski_lindsay_coding_assignment12 .
-3. Run the container:
-   docker run -p 8083:8083 uruski_lindsay_coding_assignment12
-4. Open browser at http://127.0.0.1:8083
+## Step 2 - Run Storybook
 
-### Running Locally
+npm run storybook
 
-1. Install dependencies:
-   npm install --legacy-peer-deps
-2. Start the app:
-   npm start
-3. Open browser at http://localhost:3000
+Open http://localhost:6006 to view the component library in Storybook.
 
-## View Storybook
+## Step 3 - Build the Project
 
-   npm run storybook
+npm run build
 
-Open http://localhost:6006
+This creates a production build in the /build folder.
+
+## Step 4 - Run with Docker
+
+Make sure Docker is running on your machine, then:
+
+Build the container:
+docker build -t uruski_lindsay_coding_assignment12 .
+
+Run the container:
+docker run -p 8083:8083 uruski_lindsay_coding_assignment12
+
+## Step 5 - Access the Site
+
+Open your browser and go to:
+http://127.0.0.1:8083
 
 ## Run Tests
 
-   npm test
+npm test
 
-## Components
+## Components Included
 
 - Button
 - Label
 - Text
-- Table (header, row, cell, footer)
+- Table (Table header, Table row, Table cell, Table footer)
 - Dropdown
 - Radio Button
 - Img
